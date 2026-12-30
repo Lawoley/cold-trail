@@ -1,0 +1,8 @@
+[package]
+name = "cold_trail"
+edition = "2024"
+
+[dependencies]
+
+[addresses]
+cold_trail = "0x0"

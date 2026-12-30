@@ -1,0 +1,1 @@
+{"name":"cold-trail","private":true,"type":"module","scripts":{"build:worker":"esbuild worker/src/index.js --bundle --minify --format=esm --platform=browser --outfile=site/_worker.js"},"dependencies":{"@mysten/sui":"^3.2.0","esbuild":"^0.28.2"}}
